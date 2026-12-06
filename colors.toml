@@ -3,7 +3,7 @@ mode = "light"
 
 accent = "#5A52D5"
 selection = "#E4E1F7"
-muted = "#6B6D94"
+muted = "#4A4D73"
 
 background = "#FFF8EE"
 dark_background = "#F3EADB"
@@ -11,8 +11,8 @@ darker_background = "#EADFCB"
 lighter_background = "#FFFFFF"
 
 foreground = "#1A1B3D"
-dark_foreground = "#6B6D94"
-light_foreground = "#3A3C66"
+dark_foreground = "#4A4D73"
+light_foreground = "#2B2D54"
 bright_foreground = "#1A1B3D"
 
 red = "#C93A3F"
