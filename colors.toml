@@ -1,0 +1,32 @@
+# Shiba Sakuga: palet app Shiba (shared/ui/theme/ShibaTheme.kt), krem + navy + lilac + oranye.
+mode = "light"
+
+accent = "#5A52D5"
+selection = "#E4E1F7"
+muted = "#6B6D94"
+
+background = "#FFF8EE"
+dark_background = "#F3EADB"
+darker_background = "#EADFCB"
+lighter_background = "#FFFFFF"
+
+foreground = "#1A1B3D"
+dark_foreground = "#6B6D94"
+light_foreground = "#3A3C66"
+bright_foreground = "#1A1B3D"
+
+red = "#C93A3F"
+yellow = "#B45309"
+orange = "#C2410C"
+green = "#177A5E"
+cyan = "#0F7A70"
+blue = "#5A52D5"
+magenta = "#C2366B"
+brown = "#8A3F06"
+
+bright_red = "#E0474D"
+bright_yellow = "#D99A00"
+bright_green = "#22B98F"
+bright_cyan = "#22B98F"
+bright_blue = "#8C86F5"
+bright_magenta = "#FF5C8A"
